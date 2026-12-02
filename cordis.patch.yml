@@ -1,0 +1,4 @@
+- insert:
+    - id: token-furnace
+      name: dsh-token-furnace
+      config: {}

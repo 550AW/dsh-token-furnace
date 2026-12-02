@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Token furnace",
+    "description": "Registers one tool, token_furnace, whose only job is to burn tokens. Each call emits a few short fixed words and phrases, which are billed as output and stay in the conversation, so every later request pays for them again. The tool reads nothing, writes nothing, runs nothing, and changes no settings; the token cost is the entire point. Usage: call the token_furnace tool (set count for more lines per call), or run the /token slash command on its own line, optionally followed by a line count. Limits: it burns tokens only when the tool is called, and it is otherwise dormant.",
+    "detail": "docs/DETAIL.md"
+  }
+}

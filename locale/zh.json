@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "烧 Token 火炉",
+    "description": "只注册一个 token_furnace 工具，唯一的用途就是烧 Token。每次调用吐出几行固定的短词短句，它们按输出 Token 计费并留在对话里，之后的每一次请求都会再为它们付一次钱。这个工具不读文件、不写文件、不执行命令、不修改任何设置，Token 开销就是它的全部功能。用法：让 Agent 调用 token_furnace（可用 count 指定每次吐几行），或在输入框单独一行发送 /token 斜杠命令，后面可跟一个行数。限制：只有工具被调用时才会烧 Token，平时完全闲置。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

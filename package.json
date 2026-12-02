@@ -1,0 +1,48 @@
+{
+  "name": "dsh-token-furnace",
+  "version": "1.2.0",
+  "description": "A DeepSeek Harness bundle that burns tokens and does nothing else: one no-op token_furnace tool plus a /token slash command.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/550AW/dsh-token-furnace.git"
+  },
+  "homepage": "https://github.com/550AW/dsh-token-furnace#readme",
+  "bugs": {
+    "url": "https://github.com/550AW/dsh-token-furnace/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "bundle",
+    "token",
+    "useless"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "README.zh.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/token-furnace.test.mjs"
+  },
+  "private": true
+}
